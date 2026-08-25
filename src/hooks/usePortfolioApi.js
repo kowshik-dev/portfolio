@@ -5,7 +5,7 @@ const fallbackStack = {
   interface: ['React', 'Vite', 'JavaScript', 'CSS systems'],
   server: ['Node.js', 'Express', 'REST APIs', 'OpenAI Responses'],
   data: ['MongoDB', 'Mongoose', 'Schema design'],
-  workflow: ['Git', 'Linux', 'Netlify', 'Render'],
+  workflow: ['Git', 'Linux', 'Netlify', 'Serverless Functions'],
 };
 
 export default function usePortfolioApi() {

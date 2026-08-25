@@ -88,7 +88,7 @@ function localBriefAnalysis(brief) {
     headline: 'A focused full-stack product build',
     summary: `The brief suggests a ${brief.projectType || 'digital product'} that should begin with product discovery, a clear core workflow, and a production-ready MERN foundation.`,
     fit: 'Strong fit',
-    recommendedStack: ['React', 'Node.js', 'Express', 'MongoDB', 'Mongoose', 'Netlify + Render'],
+    recommendedStack: ['React', 'Node.js', 'Express', 'MongoDB', 'Mongoose', 'Netlify Functions'],
     features: [...new Set(features)].slice(0, 6),
     phases: ['Discovery and scope', 'UX and system architecture', 'Core MERN implementation', 'QA, security, and deployment'],
     considerations: ['Confirm user roles and the primary success metric', 'Separate launch-critical scope from future enhancements'],

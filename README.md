@@ -8,8 +8,8 @@ A premium, developer-focused portfolio built as a complete MERN application.
 - Node.js + Express REST API
 - MongoDB + Mongoose inquiry persistence
 - Helmet, CORS, request limits, validation, and spam protection
-- Netlify configuration for the frontend
-- Render blueprint for the Express API
+- Netlify frontend hosting with an Express API deployed as a Netlify Function
+- Optional Render blueprint if a dedicated always-on API is preferred later
 
 ## Features
 
@@ -70,32 +70,20 @@ Contact body:
 }
 ```
 
-## Production deployment
+## Production deployment on Netlify
 
-### Frontend on Netlify
+The repository is ready for a single full-stack Netlify deployment. The committed configuration builds the Vite frontend into `dist`, deploys the Express API from `netlify/functions/api.js`, routes `/api/*` to that function, and preserves the React SPA fallback.
 
-The committed `netlify.toml` already configures:
+Do not set `VITE_API_URL` in Netlify. The browser uses the same-origin `/api` endpoint by default.
 
-```text
-Build command: npm run build
-Publish directory: dist
-```
-
-Add this Netlify environment variable after deploying the API:
-
-```text
-VITE_API_URL=https://your-api.onrender.com/api
-```
-
-### API on Render
-
-Create a Render Blueprint from this repository using `render.yaml`, then set:
+Add these variables in **Netlify > Project configuration > Environment variables**:
 
 ```text
 MONGODB_URI=mongodb+srv://...
-OPENAI_API_KEY=...
-OPENAI_MODEL=gpt-5.6-luna
-CLIENT_ORIGINS=https://kowshik.dev,https://www.kowshik.dev
+OPENAI_API_KEY=...             # optional; curated local AI works without it
+OPENAI_MODEL=gpt-5.6-luna      # optional; this is already the code default
 ```
 
-Run `npm run check` before deploying.
+Runtime secrets must be added through the Netlify UI and must never be committed. After deploying, verify `https://YOUR-SITE.netlify.app/api/health`, then connect `kowshik.dev` from Netlify Domain management.
+
+See [NETLIFY_DEPLOY.md](./NETLIFY_DEPLOY.md) for the complete launch and custom-domain checklist. Run `npm run check` before pushing.
