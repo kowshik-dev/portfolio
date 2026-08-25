@@ -18,13 +18,13 @@ export const person = {
 };
 
 export const navigation = [
-  { label: 'Home', href: '#home' }, { label: 'About', href: '#about' },
-  { label: 'Journey', href: '#journey' }, { label: 'Work', href: '#work' },
-  { label: 'Gallery', href: '#gallery' }, { label: 'GitHub', href: '#github' },
+  { label: 'About', href: '#about' }, { label: 'Journey', href: '#journey' },
+  { label: 'Work', href: '#work' }, { label: 'Stack', href: '#stack' },
+  { label: 'GitHub', href: '#github' }, { label: 'Contact', href: '#contact' },
 ];
 
-export const heroRoles = ['Full-stack products', 'Systems projects', 'Useful experiences'];
-export const skills = ['MERN', 'JavaScript', 'Python', 'C++', 'C', 'Java', 'Linux', 'Open Source'];
+export const heroRoles = ['full-stack products', 'secure REST APIs', 'developer-first experiences'];
+export const skills = ['MongoDB', 'Express', 'React', 'Node.js', 'JavaScript', 'C / C++', 'Java', 'Linux'];
 
 export const expertise = [
   { icon: 'layers', number: '01', title: 'Product Engineering', text: 'Turning requirements into clear, maintainable products with thoughtful user flows.' },
