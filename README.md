@@ -22,6 +22,27 @@ A premium, developer-focused portfolio built as a complete MERN application.
 - Cinematic page intro, pointer lighting, ambient grid, scroll reveals, animated status telemetry, and reduced-motion support
 - Graceful frontend fallback when the API is unavailable
 
+## Project structure
+
+```text
+src/
+  assets/images/       Bundled project and reference images
+  components/
+    ai/                AI assistant interface
+    layout/            Header, footer, ambient effects, and page intro
+    sections/          Page-level portfolio sections
+    ui/                Shared icons, reveal behavior, and UI primitives
+  data/                Frontend portfolio content
+  hooks/               Reusable React hooks
+  lib/                 Browser API client
+  styles/              Base and premium visual layers
+server/                Express routes, models, services, and database config
+netlify/functions/     Netlify serverless Express adapter
+public/                Static files served without bundling
+docs/                  Deployment documentation
+legacy/                Preserved pre-React implementation files
+```
+
 ## Local development
 
 Requirements: Node.js 20.19+ and a MongoDB database.
@@ -86,4 +107,4 @@ OPENAI_MODEL=gpt-5.6-luna      # optional; this is already the code default
 
 Runtime secrets must be added through the Netlify UI and must never be committed. After deploying, verify `https://YOUR-SITE.netlify.app/api/health`, then connect `kowshik.dev` from Netlify Domain management.
 
-See [NETLIFY_DEPLOY.md](./NETLIFY_DEPLOY.md) for the complete launch and custom-domain checklist. Run `npm run check` before pushing.
+See [docs/NETLIFY_DEPLOY.md](./docs/NETLIFY_DEPLOY.md) for the complete launch and custom-domain checklist. Run `npm run check` before pushing.

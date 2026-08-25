@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import Icon from './Icon';
-import Reveal from './Reveal';
-import { projects } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
+import { projects } from '../../data/portfolio';
 
 export default function Gallery() {
   const [projectId, setProjectId] = useState(projects[0].id);

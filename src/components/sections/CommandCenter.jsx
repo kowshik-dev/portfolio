@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
-import Icon from './Icon';
-import Reveal from './Reveal';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
 
 const layers = [
   { key: 'interface', label: 'Interface', code: '01', accent: 'React' },

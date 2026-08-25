@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import Icon from './Icon';
-import { askPortfolioAi } from '../lib/api';
+import Icon from '../ui/Icon';
+import { askPortfolioAi } from '../../lib/api';
 
 const greeting = {
   role: 'assistant',

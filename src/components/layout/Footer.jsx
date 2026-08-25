@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import Icon from './Icon';
-import Reveal from './Reveal';
-import { person, socials } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
+import { person, socials } from '../../data/portfolio';
 
 export default function Footer() {
   const [copied, setCopied] = useState(false);

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
-import Icon from './Icon';
-import Reveal from './Reveal';
-import { projects } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
+import { projects } from '../../data/portfolio';
 
 const filters = ['All', ...new Set(projects.map((project) => project.category))];
 

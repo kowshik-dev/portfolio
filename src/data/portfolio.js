@@ -1,15 +1,16 @@
-import profileImage from '../../kowshik-profile-new.png';
-import erpc1 from '../../erpc1.png';
-import erpc2 from '../../erpc2.png';
-import erpc3 from '../../erpc3.png';
-import erpc4 from '../../erpc4.png';
-import erpc5 from '../../erpc5.png';
-import erpc6 from '../../erpc6.png';
-import erpc7 from '../../erpc7.png';
-import toolkit1 from '../../toolkit1.png';
-import toolkit2 from '../../toolkit2.png';
-import toolkit3 from '../../toolkit3.png';
-import toolkit4 from '../../toolkit4.png';
+import erpc1 from '../assets/images/projects/erp-system/erp-01.png';
+import erpc2 from '../assets/images/projects/erp-system/erp-02.png';
+import erpc3 from '../assets/images/projects/erp-system/erp-03.png';
+import erpc4 from '../assets/images/projects/erp-system/erp-04.png';
+import erpc5 from '../assets/images/projects/erp-system/erp-05.png';
+import erpc6 from '../assets/images/projects/erp-system/erp-06.png';
+import erpc7 from '../assets/images/projects/erp-system/erp-07.png';
+import toolkit1 from '../assets/images/projects/student-toolkit/student-toolkit-01.png';
+import toolkit2 from '../assets/images/projects/student-toolkit/student-toolkit-02.png';
+import toolkit3 from '../assets/images/projects/student-toolkit/student-toolkit-03.png';
+import toolkit4 from '../assets/images/projects/student-toolkit/student-toolkit-04.png';
+
+const profileImage = '/assets/images/profile/kowshik-profile.png';
 
 export const person = {
   name: 'Kowshik', handle: 'kowshik-dev', role: 'Software Engineer',

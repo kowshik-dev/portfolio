@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import Reveal from './Reveal';
-import { journey } from '../data/portfolio';
+import Reveal from '../ui/Reveal';
+import { journey } from '../../data/portfolio';
 
 export default function Journey() {
   const [active, setActive] = useState(journey.length - 1);

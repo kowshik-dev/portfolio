@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import Icon from './Icon';
-import { navigation, person } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import { navigation, person } from '../../data/portfolio';
 
 export default function Header({ activeSection, progress }) {
   const [open, setOpen] = useState(false);

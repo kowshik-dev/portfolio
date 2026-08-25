@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import Icon from './Icon';
-import Reveal from './Reveal';
-import { heroRoles, person, skills } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
+import { heroRoles, person, skills } from '../../data/portfolio';
 
 export default function Hero({ system }) {
   const [role, setRole] = useState(0);

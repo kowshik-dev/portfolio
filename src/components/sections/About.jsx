@@ -1,6 +1,6 @@
-import Icon from './Icon';
-import Reveal from './Reveal';
-import { expertise } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
+import { expertise } from '../../data/portfolio';
 
 export default function About() {
   return <section id="about" className="section-wrap">

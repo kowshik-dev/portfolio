@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import Icon from './Icon';
-import Reveal from './Reveal';
-import { analyzeProjectBrief, submitInquiry } from '../lib/api';
-import { person } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
+import { analyzeProjectBrief, submitInquiry } from '../../lib/api';
+import { person } from '../../data/portfolio';
 
 const initialForm = { name: '', email: '', projectType: '', budget: '', message: '', company: '', source: 'portfolio' };
 

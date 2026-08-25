@@ -1,7 +1,7 @@
-import Icon from './Icon';
-import Reveal from './Reveal';
-import useGithubProfile from '../hooks/useGithubProfile';
-import { person } from '../data/portfolio';
+import Icon from '../ui/Icon';
+import Reveal from '../ui/Reveal';
+import useGithubProfile from '../../hooks/useGithubProfile';
+import { person } from '../../data/portfolio';
 
 export default function Github() {
   const { data, repos, loading, live } = useGithubProfile(person.handle);
